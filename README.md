@@ -29,7 +29,7 @@ Remove props and pieces of interior geometry from editable FiveM resources in Bl
 
 ## License
 
-Copyright (c) 2026 Brqxox.
+Copyright (c) 2026 Brqxxy.
 
 Licensed under the GNU General Public License, version 3 or later. See [LICENSE](LICENSE) for the terms, including how to keep copyright notices and provide corresponding source when distributing modified versions.
 
